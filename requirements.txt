@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+websockets
+redis
+openai
+psycopg2-binary
+langdetect
+python-dotenv
+gtts
